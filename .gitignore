@@ -1,0 +1,16 @@
+# 大文件 / 安装程序（体积大、可从源下载，不入库）
+dev_env/pkgs/Miniforge3-*.sh
+dev_env/pkgs/code-server-*-linux-*.tar.gz
+dev_env/pkgs/node-*-linux-*.tar.xz
+dev_env/pkgs/uv-*-linux-gnu.tar.gz
+
+# 构建/依赖缓存（体积大、可重新拉取，不入库）
+dev_script/cache/
+
+# 通用忽略
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
