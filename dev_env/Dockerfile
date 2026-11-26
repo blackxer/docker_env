@@ -70,8 +70,8 @@ RUN mkdir -p /tmp/uv && \
 
 # 配置 pip 全局镜像源（清华 TUNA，同时也作为 uv 的默认索引）
 RUN mkdir -p /root/.config/pip && \
-    printf '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\ntrusted-host = pypi.tuna.tsinghua.edu.cn\n' > /root/.config/pip/pip.conf && \
-    printf '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\ntrusted-host = pypi.tuna.tsinghua.edu.cn\n' > /etc/pip.conf
+    printf '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\n[install]\ntrusted-host = pypi.tuna.tsinghua.edu.cn\n' > /root/.config/pip/pip.conf && \
+    printf '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\n[install]\ntrusted-host = pypi.tuna.tsinghua.edu.cn\n' > /etc/pip.conf
 
 # uv 默认会读取 pip.conf，但也可显式设置环境变量以确保生效
 ENV UV_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
