@@ -41,6 +41,8 @@ docker run --rm -it ubuntu-2204-full:latest bash -c "
 ```
 ## docker 启动命令
 ```bash
+cd dev_script
+./init.sh
 docker run -itd --name my-dev-env \
   --network host \
   -v "$(pwd)/cache/conda/pkgs:/opt/miniforge3/pkgs" \
@@ -57,6 +59,8 @@ docker exec -it my-dev-env /bin/bash -c "
 ```
 ## docker compose 启动命令
 ```bash
+cd dev_script
+./init.sh
 docker-compose up -d
 docker-compose down -v
 ```
