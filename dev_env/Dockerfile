@@ -27,7 +27,8 @@ RUN apt-get update -y && \
 RUN apt-get install -y --no-install-recommends \
         ubuntu-standard \
         ca-certificates \
-        tree curl \
+        openssh-server tree \
+        curl \
         wget \
         git \
         vim \
