@@ -14,6 +14,9 @@ services:
       - ./cache/pip:/tmp/cache/pip-cache
       - ./cache/uv:/tmp/cache/uv-cache
       - ./cache/node:/root/.npm
+      - ./cache/code-server/ext:/root/.local/share/code-server
+      - ./cache/code-server/vscode-oss-shared:/root/.vscode-oss-shared
+      - ./cache/code-server/copilot:/root/.cache/copilot
       - /ml/ly/:/ml/ly
     command: >
       /bin/bash -c "
